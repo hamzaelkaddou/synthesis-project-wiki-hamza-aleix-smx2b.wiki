@@ -5,45 +5,6 @@
 > Last updated: 21/09/2025
 
 ---
-
-## How to paste this into Google Sites (read me first)
-
-Markdown symbols (`#`, `**`, tables…) **don't render** if you paste raw text into Google Sites. Pick one of these workflows:
-
-1. **Easy way** — open this file in a Markdown previewer (VSCode "Open Preview", or paste into https://stackedit.io). Copy from the *rendered* view → paste into Sites. Formatting is preserved.
-2. **Cleanest way** — paste the rendered version into Google Docs first, fix anything that looks odd, then copy from Docs into Sites. Sites + Docs share the same editor, so it pastes 1:1.
-3. **Manual way** — for each section below, create a new Sites page, set the heading, then copy the body text only and re-apply heading sizes from the Sites toolbar.
-
-Each `═══ PAGE: ... ═══` marker below is the boundary for one Google Sites page.
-
----
-
-═══════════════════════════════════════════════
-**PAGE: HOME**
-═══════════════════════════════════════════════
-
-# Synthesis Project Wiki
-
-## About this wiki
-
-This wiki gathers the key terms and concepts we worked on across the five subjects of the Synthesis Project. Instead of listing definitions taken straight from a manual, each entry explains:
-
-- **What the term means** — a short definition in our own words.
-- **What we use it for** — the real reason a sysadmin, developer or support tech would care about it.
-- **An example** — taken from class, from our setup, or from a tool we actually used.
-
-We split the 15 macro-topics between the two of us. The split is shown below, and each entry is signed at the bottom with the initials of whoever wrote it.
-
-## How the wiki is organised
-
-Each macro-topic is a separate page. Inside the page you'll find:
-
-1. A short intro to the topic.
-2. **3–4 key terms** with definition, usage and example.
-3. A final **exemplification** (a small practical artefact like a checklist, diagram, screenshot or code snippet) that ties the whole topic together.
-
-If you're looking for a specific term, use the alphabetical glossary at the end.
-
 ## Work distribution
 
 | Partner A — 7 topics | Partner B — 8 topics |
