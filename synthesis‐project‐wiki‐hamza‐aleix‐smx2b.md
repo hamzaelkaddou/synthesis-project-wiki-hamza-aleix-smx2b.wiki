@@ -22,9 +22,6 @@
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 1: Hardware Setup & Safety**
-═══════════════════════════════════════════════
 
 # 1. Hardware Setup & Safety
 
@@ -77,9 +74,6 @@ A short checklist we follow when assembling a new tower:
 9. Install the **GPU** last.
 10. First boot **outside the case** to confirm POST before closing it.
 
-═══════════════════════════════════════════════
-**PAGE 2: Reading Manuals & Documentation**
-═══════════════════════════════════════════════
 
 # 2. Reading Manuals & Documentation
 
@@ -149,10 +143,6 @@ A one-page cheat sheet we made for the `man` command itself:
 | 8 | Admin commands | `man 8 mount` |
 
 
-═══════════════════════════════════════════════
-**PAGE 3: Operating Systems & Updates**
-═══════════════════════════════════════════════
-
 # 3. Operating Systems & Updates
 
 The OS is the layer between hardware and applications. In this project we focused on Linux (Mint and a bit of Ubuntu Server), with Windows as a comparison.
@@ -217,9 +207,6 @@ The steps we followed in class:
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 4: Networking Basics & Incidents**
-═══════════════════════════════════════════════
 
 # 4. Networking Basics & Incidents
 
@@ -287,9 +274,6 @@ Lessons:       Add cable check as step 1 in lab opening routine.
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 5: LAN Building & Configuration**
-═══════════════════════════════════════════════
 
 # 5. LAN Building & Configuration
 
@@ -356,9 +340,6 @@ A simple star topology we drew for the lab:
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 6: Network Troubleshooting**
-═══════════════════════════════════════════════
 
 # 6. Network Troubleshooting
 
@@ -427,9 +408,6 @@ $ traceroute wikipedia.org
 
 Reading: 98 ms latency is fine for a server in the Netherlands. The `*` at hop 4 doesn't mean it's broken — many routers are configured to ignore traceroute.
 
-═══════════════════════════════════════════════
-**PAGE 7: Service Exploitation**
-═══════════════════════════════════════════════
 
 # 7. Service Exploitation
 
@@ -499,9 +477,6 @@ The minimal `mysite.conf` we deployed in class:
     CustomLog ${APACHE_LOG_DIR}/mysite-access.log combined
 </VirtualHost>
 ```
-═══════════════════════════════════════════════
-**PAGE 8: Office Tools & Backups**
-═══════════════════════════════════════════════
 
 # 8. Office Tools & Backups
 
@@ -554,9 +529,6 @@ A simplified template we used in class:
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 9: Media & User Support**
-═══════════════════════════════════════════════
 
 # 9. Media & User Support
 
@@ -619,9 +591,6 @@ LAST UPDATED: 2024-05-10 by IT support
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 10: Web Apps and CMS**
-═══════════════════════════════════════════════
 
 # 10. Web Apps and CMS
 
@@ -681,9 +650,6 @@ The minimum recipe for a working site:
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 11: Cloud & Virtualisation**
-═══════════════════════════════════════════════
 
 # 11. Cloud & Virtualisation
 
@@ -761,9 +727,6 @@ volumes:
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 12: Basic Programming**
-═══════════════════════════════════════════════
 
 # 12. Basic Programming
 
@@ -867,9 +830,6 @@ print("Strong" if is_strong(pw) else "Too weak")
 
 ---
 
-═══════════════════════════════════════════════
-**PAGE 13: Databases & Forms**
-═══════════════════════════════════════════════
 
 # 13. Databases & Forms
 
@@ -968,11 +928,6 @@ $stmt->execute([
 echo "Thanks, we'll get back to you soon.";
 ```
 
-
-═══════════════════════════════════════════════
-**PAGE 14: Version Control & Projects**
-═══════════════════════════════════════════════
-
 # 14. Version Control & Projects
 
 Once more than one person touches a file, you need version control. Git is the standard; GitHub the most popular hosting. For the project itself, a Gantt chart keeps everyone on schedule.
@@ -1036,11 +991,6 @@ A bar chart showing tasks against a timeline, with dependencies.
 * 1234567 Update README
 ```
 
-
-
-═══════════════════════════════════════════════
-**PAGE 15: Ethical Hacking & Security**
-═══════════════════════════════════════════════
 
 # 15. Ethical Hacking & Security
 
